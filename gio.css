@@ -1,0 +1,74 @@
+*{
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+.header{
+  background:#131921;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:#ff9900;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.account p{
+  font-size:13px;
+  opacity:0.8;
+}
+
+/* MENU */
+.tab-menu{
+  display:flex;
+  border-bottom:2px solid #ddd;
+  background:#f3f3f3;
+}
+
+.tab-menu a{
+  padding:12px 20px;
+  text-decoration:none;
+  color:#000;
+}
+
+.tab-menu a:hover{
+  background:#eaeaea;
+}
+
+/* CONTENT */
+.content{
+  padding:20px;
+}
+
+/* TAB LOGIC */
+.tab{
+  display:none;
+}
+
+.tab:target{
+  display:block;
+}
+
+/* DEFAULT = ĐƠN MUA */
+.content > .tab:first-child{
+  display:block;
+}
+
+/* ITEM */
+.item{
+  display:flex;
+  gap:15px;
+  padding:15px 0;
+  border-bottom:1px solid #ddd;
+}
+
+.item img{
+  width:100px;
+}
